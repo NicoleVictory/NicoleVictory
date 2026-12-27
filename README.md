@@ -17,11 +17,11 @@ I wrote my first lines of code through Technovation Girls. A few years later, I 
 
 </details>
 
-<img width="100%" src="assets/dark/interests.svg" alt="Machine learning / Model evaluation &amp; generalization · Data engineering / Distributed data pipelines · Applied AI / Intelligent decision systems · Scientific computing / Astronomical data analysis">
+<img width="100%" src="assets/dark/interests.svg" alt="Machine learning / Model evaluation &amp; generalization · Data engineering / Distributed data pipelines · Applied AI / Intelligent decision systems · Scientific computing / Data analysis">
 
 ## Currently building
 
-**Astro-Telemetry · nISpace**
+**Astro-Telemetry · InSpace**
 
 I'm building a pipeline that turns alerts from the Zwicky Transient Facility into datasets our astronomy group can use to study transient events.
 
@@ -49,7 +49,7 @@ We compared decision trees and random forests for predicting **VDRL test results
 
 **[FollowLine · Competitive robotics](https://github.com/garagino/FollowLine)** · *Team project*
 
-I tuned the **PID controller** on an ESP32 robot using infrared sensor readings to correct steering. Regional competition winner and national finalist competition.
+I tuned the **PID controller** on an ESP32 robot using infrared sensor readings to correct steering. Regional competition winner and national competitor.
 
 ## Technical toolkit
 

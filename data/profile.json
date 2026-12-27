@@ -18,7 +18,7 @@
     ],
     [
       "Scientific computing",
-      "Astronomical data analysis"
+      "Data analysis"
     ]
   ],
   "tools": {
@@ -88,11 +88,11 @@
       "title": "FollowLine · Competitive robotics",
       "type": "Team project",
       "url": "https://github.com/garagino/FollowLine",
-      "description": "I tuned the **PID controller** on an ESP32 robot using infrared sensor readings to correct steering. Regional competition winner and national finalist competition."
+      "description": "I tuned the **PID controller** on an ESP32 robot using infrared sensor readings to correct steering. Regional competition winner and national competitor."
     }
   ],
   "current": {
-    "name": "Astro-Telemetry · nISpace",
+    "name": "Astro-Telemetry · InSpace",
     "description": "I'm building a pipeline that turns alerts from the Zwicky Transient Facility into datasets our astronomy group can use to study transient events.",
     "focus": "I'm investigating to add schema checks and data quality metrics at each stage. I use hypothesis tests to investigate patterns in the alerts and SHAP to examine which features influence model predictions.",
     "stages": [
