@@ -1,0 +1,118 @@
+{
+  "name": "Nicole Victory",
+  "handle": "NicoleVictory",
+  "email": "nvms@cesar.school",
+  "linkedin": "https://www.linkedin.com/in/nicole-victory-marinho-da-silva/",
+  "interests": [
+    [
+      "Machine learning",
+      "Model evaluation & generalization"
+    ],
+    [
+      "Data engineering",
+      "Distributed data pipelines"
+    ],
+    [
+      "Applied AI",
+      "Intelligent decision systems"
+    ],
+    [
+      "Scientific computing",
+      "Astronomical data analysis"
+    ]
+  ],
+  "tools": {
+    "Programming": [
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "Machine learning": [
+      "PyTorch",
+      "TensorFlow",
+      "scikit-learn",
+      "OpenCV"
+    ],
+    "Data science": [
+      "pandas",
+      "NumPy",
+      "Matplotlib",
+      "Tableau"
+    ],
+    "Data engineering": [
+      "PySpark",
+      "Airflow",
+      "BigQuery",
+      "PostgreSQL"
+    ],
+    "Engineering": [
+      "Git",
+      "Docker",
+      "AWS",
+      "FastAPI"
+    ]
+  },
+  "palette": [
+    "#151321",
+    "#F2EAF8",
+    "#F2A7CD",
+    "#B8A7F4",
+    "#A5DDCA"
+  ],
+  "projects": [
+    {
+      "title": "Wildfire hotspot forecasting in Brazil",
+      "url": "https://github.com/Rob-A-B/wildfire-hotspots",
+      "description": "We processed satellite records with **Dask-cuDF**. A seasonal forecast tracked 2025 observations more closely than a random forest that treated the 2024 spike as a recurring pattern.",
+      "type": "Team project"
+    },
+    {
+      "title": "AI-Driven Query and Index Optimization in Relational Databases",
+      "type": "Undergraduate thesis",
+      "url": "https://docs.google.com/document/d/1mcio0E5pY5wpVN30GAMBr9rfMZpM5iys/edit?usp=sharing&ouid=104886817203871962199&rtpof=true&sd=true",
+      "description": "I benchmarked **Neo and Balsa** against PostgreSQL on JOB and TPC-H. Both could outperform PostgreSQL on familiar workloads, but the advantage varied across train/test splits. The thesis contents are im portuguese."
+    },
+    {
+      "title": "American Sign Language alphabet recognition",
+      "url": "https://github.com/JulioHolanda/American-Sign-Language-ASL-Recognition",
+      "description": "We fine-tuned **VGG16** to classify ASL alphabet signs, then used a confusion matrix and Grad-CAM to investigate which letters the model mixed up and where it looked.",
+      "type": "Team project"
+    },
+    {
+      "title": "Congenital syphilis data analysis in Brazil",
+      "url": "https://github.com/Rob-A-B/Predicting-congenital-syphilis",
+      "description": "We compared decision trees and random forests for predicting **VDRL test results** from Brazilian records spanning 2013–2021, evaluating precision, recall and F1.",
+      "type": "Team project"
+    },
+    {
+      "title": "FollowLine · Competitive robotics",
+      "type": "Team project",
+      "url": "https://github.com/garagino/FollowLine",
+      "description": "I tuned the **PID controller** on an ESP32 robot using infrared sensor readings to correct steering. Regional competition winner and national finalist competition."
+    }
+  ],
+  "current": {
+    "name": "Astro-Telemetry · nISpace",
+    "description": "I'm building a pipeline that turns alerts from the Zwicky Transient Facility into datasets our astronomy group can use to study transient events.",
+    "focus": "I'm investigating to add schema checks and data quality metrics at each stage. I use hypothesis tests to investigate patterns in the alerts and SHAP to examine which features influence model predictions.",
+    "stages": [
+      [
+        "ZTF REST API",
+        "Ingest alerts"
+      ],
+      [
+        "PySpark",
+        "Process records"
+      ],
+      [
+        "BigQuery",
+        "Store datasets"
+      ],
+      [
+        "Analysis",
+        "Test hypotheses"
+      ]
+    ],
+    "orchestrator": "Airflow"
+  }
+}
